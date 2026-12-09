@@ -47,8 +47,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AxonSDK",
-            url: "https://artifacts.applovin.com/ios/com/applovin/axon-sdk/AxonSDK-1.3.4.xcframework.zip",
-            checksum: "4d1a1b99c4efbbcf55acf81882a2972a2e0212ba7627eee3e0e4a7f2ee64c72e"
+            url: "https://artifacts.applovin.com/ios/com/applovin/axon-sdk/AxonSDK-1.3.5.xcframework.zip",
+            checksum: "7f31622c520b022f07cf839f9adc8d226b7b85ffb422cb2d7dfe731caee61498"
         )
     ]
 )
